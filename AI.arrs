@@ -1,7 +1,7 @@
 # NAME: AI
 # GENERATED-FOR: Anywhere Routing Rule Set
 # DESCRIPTION: 精选 AI 服务分流规则（Anywhere 专用，自动生成，每日更新）
-# RULES: 191
+# RULES: 197
 # SKIPPED: 20
 # SKIPPED-TYPES: IP-ASN=3, PROCESS-NAME=17
 # SOURCES:
@@ -24,7 +24,7 @@
 # 注: 与 muse-rules 重叠的 6 个 Meta AI 域名已剔除，
 # 两个规则集可指向不同节点。
 # 导入后请手动把该规则集指向你的代理策略组。
-# 生成日期: 2026-12-12
+# 生成日期: 2026-12-13
 
 name = AI
 2, ai.com
@@ -160,12 +160,17 @@ name = AI
 2, tongyi.com
 2, turn.livekit.cloud
 2, x.ai
+2, aicode.clients.google.com
+2, aicode.clients6.google.com
+2, alkalicore-pa.clients.google.com
 2, alkalicore-pa.clients6.google.com
+2, alkalimakersuite-pa.clients.google.com
 2, alkalimakersuite-pa.clients6.google.com
 2, anthropic-com.ghost.io
 2, anthropic.com.cdn.cloudflare.net
 2, antigravity-pa.googleapis.com
 2, antigravity.googleapis.com
+2, antigravity.static.usercontent.goog
 2, api.msn.com
 2, appsgenaiserver-pa.clients.google.com
 2, appsgenaiserver-pa.clients6.google.com
@@ -206,6 +211,7 @@ name = AI
 2, static.cloudflareinsights.com
 2, storage.googleapis.com
 2, sydney.bing.com
+2, webchannel-alkalimakersuite-pa.clients.google.com
 2, webchannel-alkalimakersuite-pa.clients6.google.com
 3, chatgpt-async-webps-prod
 3, datadog
