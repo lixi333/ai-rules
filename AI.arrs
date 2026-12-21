@@ -1,9 +1,9 @@
 # NAME: AI
 # GENERATED-FOR: Anywhere Routing Rule Set
 # DESCRIPTION: 精选 AI 服务分流规则（Anywhere 专用，自动生成，每日更新）
-# RULES: 199
-# SKIPPED: 20
-# SKIPPED-TYPES: IP-ASN=3, PROCESS-NAME=17
+# RULES: 214
+# SKIPPED: 19
+# SKIPPED-TYPES: IP-ASN=2, PROCESS-NAME=17
 # SOURCES:
 # - https://cdn.jsdelivr.net/gh/VPSDance/ai-proxy-rules@main/rules/loon/openai.list
 # - https://cdn.jsdelivr.net/gh/VPSDance/ai-proxy-rules@main/rules/loon/anthropic.list
@@ -24,7 +24,7 @@
 # 注: 与 muse-rules 重叠的 6 个 Meta AI 域名已剔除，
 # 两个规则集可指向不同节点。
 # 导入后请手动把该规则集指向你的代理策略组。
-# 生成日期: 2026-12-20
+# 生成日期: 2026-12-21
 
 name = AI
 2, ai.com
@@ -34,7 +34,6 @@ name = AI
 2, aida.googleapis.com
 2, aisandbox-pa.googleapis.com
 2, aistudio.google.com
-2, algolia.net
 2, ant.dev
 2, anthropic.com
 2, anthropic.com.cn
@@ -43,12 +42,7 @@ name = AI
 2, antigravity.google
 2, antigravity.google.com
 2, antspace.dev
-2, api.microsoftapp.net
-2, api.statsig.com
-2, auth0.com
 2, bard.google.com
-2, bing-shopping.microsoft-falcon.io
-2, challenges.cloudflare.com
 2, chat.com
 2, chatbotclaude.com
 2, chatgpt.com
@@ -67,7 +61,9 @@ name = AI
 2, claudepages.dev
 2, claudestudio.com
 2, claudeusercontent.com
-2, client-api.arkoselabs.com
+2, copilot-stg.com
+2, copilot.cloud.microsoft
+2, copilot.com
 2, copilot.microsoft.com
 2, crixet.com
 2, cursor-cdn.com
@@ -79,8 +75,6 @@ name = AI
 2, deepmind.google
 2, deepseek.com
 2, deepseeksvc.com
-2, edgeservices.bing.com
-2, featuregates.org
 2, flow.google
 2, flow.google.com
 2, g.ai
@@ -95,17 +89,16 @@ name = AI
 2, grok.com
 2, groq.com
 2, host.livekit.cloud
-2, identrust.com
 2, intercom.io
 2, intercomcdn.com
 2, interface.feedback
 2, jules.google
 2, jules.google.com
+2, kimi.ai
 2, kimi.com
 2, labs.google
 2, labs.google.com
 2, labstailwind.pa.googleapis.com
-2, launchdarkly.com
 2, lcicat.org
 2, lcicollections.org
 2, makersuite.google.com
@@ -126,7 +119,6 @@ name = AI
 2, oaistatic.com
 2, oaistatsig.com
 2, oaiusercontent.com
-2, observeit.net
 2, opal.google
 2, opal.google.com
 2, openai.com
@@ -145,19 +137,19 @@ name = AI
 2, proactivebackend-pa.googleapis.com
 2, qianwen.aliyun.com
 2, qianwen.com
+2, qianwenai.com
 2, qoder.cn
 2, qoder.com.cn
 2, qwen.ai
+2, qwen.com
 2, qwenlm.ai
 2, robinfrontend-pa.googleapis.com
 2, searchgpt.com
-2, segment.io
 2, sentry.io
 2, sillylittleguy.org
 2, sora.com
 2, statsigapi.net
 2, stitch.withgoogle.com
-2, stripe.com
 2, tongyi.aliyun.com
 2, tongyi.com
 2, turn.livekit.cloud
@@ -169,32 +161,44 @@ name = AI
 2, alkalimakersuite-pa.clients.google.com
 2, alkalimakersuite-pa.clients6.google.com
 2, anthropic-com.ghost.io
+2, anthropic.auth0.com
 2, anthropic.com.cdn.cloudflare.net
 2, antigravity-pa.googleapis.com
 2, antigravity.googleapis.com
 2, antigravity.static.usercontent.goog
 2, api.msn.com
+2, api.statsig.com
 2, appsgenaiserver-pa.clients.google.com
 2, appsgenaiserver-pa.clients6.google.com
 2, appsgenaiserver-pa.googleapis.com
 2, assets.msn.com
 2, bailian.console.aliyun.com
-2, browser-intake-datadoghq.com
+2, bing-shopping.microsoft-falcon.io
 2, browser-intake-us5-datadoghq.com
 2, cdn.growthbook.io
 2, cdn.usefathom.com
+2, cdn.workos.com
+2, challenges.cloudflare.com
+2, client-api.arkoselabs.com
 2, cloudaicompanion.googleapis.com
 2, cloudcode-pa.googleapis.com
 2, copilot-proxy.githubusercontent.com
+2, copilot-reports.github.com
 2, copilot-workspace.githubnext.com
 2, copilotprodattachments.blob.core.windows.net
 2, daily-cloudcode-pa.googleapis.com
+2, dashscope-intl.aliyuncs.com
 2, dashscope.aliyuncs.com
+2, default.exp-tas.com
+2, edgeservices.bing.com
+2, forwarder.workos.com
+2, frontend-apps-multi-region.workos.com
 2, gateway.bingviz.microsoft.net
 2, gateway.bingviz.microsoftapp.net
 2, geminiweb-pa.clients.google.com
 2, geminiweb-pa.clients6.google.com
-2, in.appcenter.ms
+2, images.workoscdn.com
+2, js.stripe.com
 2, location.microsoft.com
 2, notebooklm-pa.googleapis.com
 2, notebooklm.googleapis.com
@@ -203,18 +207,29 @@ name = AI
 2, openaiassets.blob.core.windows.net
 2, openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
 2, openaicomproductionae4b.blob.core.windows.net
+2, origin-tracker.githubusercontent.com
 2, ppl-ai-file-upload.s3.amazonaws.com
 2, pplx-res.cloudinary.com
+2, production-copilot-host-austriaeast.webpubsub.azure.com
+2, production-copilot-host-centralus-02.webpubsub.azure.com
+2, production-copilot-host-centralus.webpubsub.azure.com
+2, production-copilot-host-eastasia.webpubsub.azure.com
 2, production-copilot-host-westus.webpubsub.azure.com
+2, production-copilot-host-westus3.webpubsub.azure.com
+2, production-copilot-host.webpubsub.azure.com
 2, production-openaicom-storage.azureedge.net
 2, qodercn-jb.oss-cn-hangzhou.aliyuncs.com
-2, self.events.data.microsoft.com
 2, servd-anthropic-website.b-cdn.net
-2, static.cloudflareinsights.com
+2, setup.workos.com
 2, storage.googleapis.com
 2, sydney.bing.com
+2, token-plan.ap-southeast-1.maas.aliyuncs.com
+2, token-plan.cn-beijing.maas.aliyuncs.com
+2, token-plan.maas.qianwenaiapi.com
+2, token-plan.maas.qwencloudapi.com
 2, webchannel-alkalimakersuite-pa.clients.google.com
 2, webchannel-alkalimakersuite-pa.clients6.google.com
+2, workos.imgix.net
 3, chatgpt-async-webps-prod
 3, datadog
 3, openai
