@@ -1,7 +1,7 @@
 # NAME: AI
 # GENERATED-FOR: Anywhere Routing Rule Set
 # DESCRIPTION: 精选 AI 服务分流规则（Anywhere 专用，自动生成，每日更新）
-# RULES: 214
+# RULES: 240
 # SKIPPED: 19
 # SKIPPED-TYPES: IP-ASN=2, PROCESS-NAME=17
 # SOURCES:
@@ -24,7 +24,7 @@
 # 注: 与 muse-rules 重叠的 6 个 Meta AI 域名已剔除，
 # 两个规则集可指向不同节点。
 # 导入后请手动把该规则集指向你的代理策略组。
-# 生成日期: 2026-12-21
+# 生成日期: 2026-12-22
 
 name = AI
 2, ai.com
@@ -42,6 +42,8 @@ name = AI
 2, antigravity.google
 2, antigravity.google.com
 2, antspace.dev
+2, ap-northeast-1.maas.aliyuncs.com
+2, ap-southeast-1.maas.aliyuncs.com
 2, bard.google.com
 2, chat.com
 2, chatbotclaude.com
@@ -61,6 +63,8 @@ name = AI
 2, claudepages.dev
 2, claudestudio.com
 2, claudeusercontent.com
+2, cn-beijing.maas.aliyuncs.com
+2, cn-hongkong.maas.aliyuncs.com
 2, copilot-stg.com
 2, copilot.cloud.microsoft
 2, copilot.com
@@ -75,6 +79,7 @@ name = AI
 2, deepmind.google
 2, deepseek.com
 2, deepseeksvc.com
+2, eu-central-1.maas.aliyuncs.com
 2, flow.google
 2, flow.google.com
 2, g.ai
@@ -145,7 +150,6 @@ name = AI
 2, qwenlm.ai
 2, robinfrontend-pa.googleapis.com
 2, searchgpt.com
-2, sentry.io
 2, sillylittleguy.org
 2, sora.com
 2, statsigapi.net
@@ -153,9 +157,11 @@ name = AI
 2, tongyi.aliyun.com
 2, tongyi.com
 2, turn.livekit.cloud
+2, us-east-1.maas.aliyuncs.com
 2, x.ai
 2, aicode.clients.google.com
 2, aicode.clients6.google.com
+2, aisandbox-pa-webchannel.clients6.google.com
 2, alkalicore-pa.clients.google.com
 2, alkalicore-pa.clients6.google.com
 2, alkalimakersuite-pa.clients.google.com
@@ -174,7 +180,7 @@ name = AI
 2, assets.msn.com
 2, bailian.console.aliyun.com
 2, bing-shopping.microsoft-falcon.io
-2, browser-intake-us5-datadoghq.com
+2, browser-intake-datadoghq.com
 2, cdn.growthbook.io
 2, cdn.usefathom.com
 2, cdn.workos.com
@@ -182,12 +188,29 @@ name = AI
 2, client-api.arkoselabs.com
 2, cloudaicompanion.googleapis.com
 2, cloudcode-pa.googleapis.com
+2, cn-hongkong.dashscope.aliyuncs.com
 2, copilot-proxy.githubusercontent.com
 2, copilot-reports.github.com
+2, copilot-telemetry-service.githubusercontent.com
+2, copilot-telemetry.githubusercontent.com
 2, copilot-workspace.githubnext.com
 2, copilotprodattachments.blob.core.windows.net
 2, daily-cloudcode-pa.googleapis.com
+2, dashscope-a717.oss-accelerate.aliyuncs.com
 2, dashscope-intl.aliyuncs.com
+2, dashscope-result-bj.oss-accelerate.aliyuncs.com
+2, dashscope-result-bj.oss-cn-beijing.aliyuncs.com
+2, dashscope-result-cd.oss-cn-chengdu.aliyuncs.com
+2, dashscope-result-gz.oss-cn-guangzhou.aliyuncs.com
+2, dashscope-result-hy.oss-cn-heyuan.aliyuncs.com
+2, dashscope-result-hz.oss-cn-hangzhou.aliyuncs.com
+2, dashscope-result-sh.oss-accelerate.aliyuncs.com
+2, dashscope-result-sh.oss-cn-shanghai.aliyuncs.com
+2, dashscope-result-sz.oss-cn-shenzhen.aliyuncs.com
+2, dashscope-result-wlcb-acdr-1.oss-cn-wulanchabu-acdr-1.aliyuncs.com
+2, dashscope-result-wlcb.oss-cn-wulanchabu.aliyuncs.com
+2, dashscope-result-zjk.oss-cn-zhangjiakou.aliyuncs.com
+2, dashscope-us.aliyuncs.com
 2, dashscope.aliyuncs.com
 2, default.exp-tas.com
 2, edgeservices.bing.com
@@ -202,6 +225,10 @@ name = AI
 2, location.microsoft.com
 2, notebooklm-pa.googleapis.com
 2, notebooklm.googleapis.com
+2, o207216.ingest.sentry.io
+2, o207216.ingest.us.sentry.io
+2, o33249.ingest.sentry.io
+2, o33249.ingest.us.sentry.io
 2, odc.officeapps.live.com
 2, openai-api.arkoselabs.com
 2, openaiassets.blob.core.windows.net
@@ -219,12 +246,11 @@ name = AI
 2, production-copilot-host.webpubsub.azure.com
 2, production-openaicom-storage.azureedge.net
 2, qodercn-jb.oss-cn-hangzhou.aliyuncs.com
+2, rum.browser-intake-datadoghq.com
 2, servd-anthropic-website.b-cdn.net
 2, setup.workos.com
 2, storage.googleapis.com
 2, sydney.bing.com
-2, token-plan.ap-southeast-1.maas.aliyuncs.com
-2, token-plan.cn-beijing.maas.aliyuncs.com
 2, token-plan.maas.qianwenaiapi.com
 2, token-plan.maas.qwencloudapi.com
 2, webchannel-alkalimakersuite-pa.clients.google.com
