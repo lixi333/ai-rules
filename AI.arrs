@@ -1,7 +1,7 @@
 # NAME: AI
 # GENERATED-FOR: Anywhere Routing Rule Set
 # DESCRIPTION: 精选 AI 服务分流规则（Anywhere 专用，自动生成，每日更新）
-# RULES: 240
+# RULES: 243
 # SKIPPED: 19
 # SKIPPED-TYPES: IP-ASN=2, PROCESS-NAME=17
 # SOURCES:
@@ -24,15 +24,13 @@
 # 注: 与 muse-rules 重叠的 6 个 Meta AI 域名已剔除，
 # 两个规则集可指向不同节点。
 # 导入后请手动把该规则集指向你的代理策略组。
-# 生成日期: 2026-12-26
+# 生成日期: 2026-12-27
 
 name = AI
 2, ai.com
+2, ai.dev
 2, ai.google.dev
 2, ai.studio
-2, aicode.googleapis.com
-2, aida.googleapis.com
-2, aisandbox-pa.googleapis.com
 2, aistudio.google.com
 2, ant.dev
 2, anthropic.com
@@ -83,7 +81,6 @@ name = AI
 2, flow.google
 2, flow.google.com
 2, g.ai
-2, geller-pa.googleapis.com
 2, gemini.google
 2, gemini.google.com
 2, gemini.gstatic.com
@@ -103,7 +100,6 @@ name = AI
 2, kimi.com
 2, labs.google
 2, labs.google.com
-2, labstailwind.pa.googleapis.com
 2, lcicat.org
 2, lcicollections.org
 2, makersuite.google.com
@@ -139,7 +135,6 @@ name = AI
 2, poe.com
 2, poecdn.net
 2, pplx.ai
-2, proactivebackend-pa.googleapis.com
 2, qianwen.aliyun.com
 2, qianwen.com
 2, qianwenai.com
@@ -148,7 +143,6 @@ name = AI
 2, qwen.ai
 2, qwen.com
 2, qwenlm.ai
-2, robinfrontend-pa.googleapis.com
 2, searchgpt.com
 2, sillylittleguy.org
 2, sora.com
@@ -161,11 +155,16 @@ name = AI
 2, x.ai
 2, aicode.clients.google.com
 2, aicode.clients6.google.com
+2, aicode.googleapis.com
+2, aida.googleapis.com
 2, aisandbox-pa-webchannel.clients6.google.com
+2, aisandbox-pa.googleapis.com
 2, alkalicore-pa.clients.google.com
 2, alkalicore-pa.clients6.google.com
 2, alkalimakersuite-pa.clients.google.com
 2, alkalimakersuite-pa.clients6.google.com
+2, alkalimakersuiteapplets.pa.clients.google.com
+2, alkalimakersuiteapplets.pa.clients6.google.com
 2, anthropic-com.ghost.io
 2, anthropic.auth0.com
 2, anthropic.com.cdn.cloudflare.net
@@ -218,10 +217,12 @@ name = AI
 2, frontend-apps-multi-region.workos.com
 2, gateway.bingviz.microsoft.net
 2, gateway.bingviz.microsoftapp.net
+2, geller-pa.googleapis.com
 2, geminiweb-pa.clients.google.com
 2, geminiweb-pa.clients6.google.com
 2, images.workoscdn.com
 2, js.stripe.com
+2, labstailwind.pa.googleapis.com
 2, location.microsoft.com
 2, notebooklm-pa.googleapis.com
 2, notebooklm.googleapis.com
@@ -237,6 +238,7 @@ name = AI
 2, origin-tracker.githubusercontent.com
 2, ppl-ai-file-upload.s3.amazonaws.com
 2, pplx-res.cloudinary.com
+2, proactivebackend-pa.googleapis.com
 2, production-copilot-host-austriaeast.webpubsub.azure.com
 2, production-copilot-host-centralus-02.webpubsub.azure.com
 2, production-copilot-host-centralus.webpubsub.azure.com
@@ -246,6 +248,7 @@ name = AI
 2, production-copilot-host.webpubsub.azure.com
 2, production-openaicom-storage.azureedge.net
 2, qodercn-jb.oss-cn-hangzhou.aliyuncs.com
+2, robinfrontend-pa.googleapis.com
 2, rum.browser-intake-datadoghq.com
 2, servd-anthropic-website.b-cdn.net
 2, setup.workos.com
