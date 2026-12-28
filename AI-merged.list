@@ -5,7 +5,7 @@
 #    perplexity, midjourney, groq, poe, openrouter, mistral-ai,
 #    moonshot-ai, alibaba-ai) + 手动补充 Grok
 # 注: 与 muse-rules 重叠的 6 个 Meta AI 域名已剔除
-# 生成日期: 2026-12-27
+# 生成日期: 2026-12-28
 
 # === DOMAIN-SUFFIX ===
 DOMAIN-SUFFIX,ai.com
@@ -128,6 +128,7 @@ DOMAIN-SUFFIX,searchgpt.com
 DOMAIN-SUFFIX,sillylittleguy.org
 DOMAIN-SUFFIX,sora.com
 DOMAIN-SUFFIX,statsigapi.net
+DOMAIN-SUFFIX,stitch.google.com
 DOMAIN-SUFFIX,stitch.withgoogle.com
 DOMAIN-SUFFIX,tongyi.aliyun.com
 DOMAIN-SUFFIX,tongyi.com
@@ -235,6 +236,7 @@ DOMAIN,robinfrontend-pa.googleapis.com
 DOMAIN,rum.browser-intake-datadoghq.com
 DOMAIN,servd-anthropic-website.b-cdn.net
 DOMAIN,setup.workos.com
+DOMAIN,stitch.googleapis.com
 DOMAIN,storage.googleapis.com
 DOMAIN,sydney.bing.com
 DOMAIN,token-plan.maas.qianwenaiapi.com

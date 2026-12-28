@@ -1,7 +1,7 @@
 # NAME: AI
 # GENERATED-FOR: Anywhere Routing Rule Set
 # DESCRIPTION: 精选 AI 服务分流规则（Anywhere 专用，自动生成，每日更新）
-# RULES: 243
+# RULES: 245
 # SKIPPED: 19
 # SKIPPED-TYPES: IP-ASN=2, PROCESS-NAME=17
 # SOURCES:
@@ -24,7 +24,7 @@
 # 注: 与 muse-rules 重叠的 6 个 Meta AI 域名已剔除，
 # 两个规则集可指向不同节点。
 # 导入后请手动把该规则集指向你的代理策略组。
-# 生成日期: 2026-12-27
+# 生成日期: 2026-12-28
 
 name = AI
 2, ai.com
@@ -147,6 +147,7 @@ name = AI
 2, sillylittleguy.org
 2, sora.com
 2, statsigapi.net
+2, stitch.google.com
 2, stitch.withgoogle.com
 2, tongyi.aliyun.com
 2, tongyi.com
@@ -252,6 +253,7 @@ name = AI
 2, rum.browser-intake-datadoghq.com
 2, servd-anthropic-website.b-cdn.net
 2, setup.workos.com
+2, stitch.googleapis.com
 2, storage.googleapis.com
 2, sydney.bing.com
 2, token-plan.maas.qianwenaiapi.com
