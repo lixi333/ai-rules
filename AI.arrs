@@ -1,7 +1,7 @@
 # NAME: AI
 # GENERATED-FOR: Anywhere Routing Rule Set
 # DESCRIPTION: 精选 AI 服务分流规则（Anywhere 专用，自动生成，每日更新）
-# RULES: 248
+# RULES: 249
 # SKIPPED: 21
 # SKIPPED-TYPES: IP-ASN=2, PROCESS-NAME=19
 # SOURCES:
@@ -24,7 +24,7 @@
 # 注: 与 muse-rules 重叠的 6 个 Meta AI 域名已剔除，
 # 两个规则集可指向不同节点。
 # 导入后请手动把该规则集指向你的代理策略组。
-# 生成日期: 2026-12-29
+# 生成日期: 2026-12-30
 
 name = AI
 2, ai.com
@@ -88,6 +88,7 @@ name = AI
 2, generativeai.google
 2, generativelanguage.googleapis.com
 2, githubcopilot.com
+2, google.ai
 2, grok.com
 2, groq.com
 2, host.livekit.cloud
